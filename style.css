@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: #f6f7f8;
+    color: #262626;
+}
+
+/* Navbar */
+.navbar {
+    height: 60px;
+    background: #1c1c1c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.logo {
+    color: #ffa116;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: #b3b3b3;
+    margin: 0 12px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.nav-links .active {
+    color: white;
+    border-bottom: 2px solid #ffa116;
+    padding-bottom: 5px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-right input {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 13px;
+}
+
+.profile {
+    width: 32px;
+    height: 32px;
+    background: #ffa116;
+    color: black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* Main */
+.main {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+/* Problems Card */
+.problems-card {
+    width: 85%;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+/* Header */
+.problems-header {
+    display: grid;
+    grid-template-columns: 1fr 6fr 2fr 2fr;
+    padding: 15px 20px;
+    background: #fafafa;
+    font-size: 13px;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* Rows */
+.problem-row {
+    display: grid;
+    grid-template-columns: 1fr 6fr 2fr 2fr;
+    padding: 15px 20px;
+    font-size: 14px;
+    border-bottom: 1px solid #f0f0f0;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+.problem-row:hover {
+    background: #f9f9f9;
+}
+
+/* Status */
+.status {
+    text-align: center;
+    font-size: 16px;
+}
+
+.solved {
+    color: #2cbb5d;
+}
+
+.unsolved {
+    color: #c2c2c2;
+}
+
+/* Title */
+.title {
+    cursor: pointer;
+}
+
+.title:hover {
+    color: #ffa116;
+}
+
+/* Difficulty Badges */
+.badge {
+    width: fit-content;
+    padding: 4px 10px;
+    border-radius: 14px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.easy {
+    color: #2cbb5d;
+    background: #e8f7ee;
+}
+
+.medium {
+    color: #f0a500;
+    background: #fff4e0;
+}
+
+.hard {
+    color: #e74c3c;
+    background: #fdecea;
+}
